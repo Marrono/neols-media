@@ -11,7 +11,7 @@ import urllib.parse
 import urllib.request
 
 API = "https://commons.wikimedia.org/w/api.php"
-UA = {"User-Agent": "NeolsCardBot/1.0 (https://www.instagram.com/neols.news/; neols card news) python-urllib"}
+UA = {"User-Agent": "NeolsCardBot/1.0 (https://www.instagram.com/neols.news/; neols card news; contact via github.com/Marrono/neols-media)"}
 OK = re.compile(r"^(cc0|public domain|pd|cc by \d|cc-by-\d|cc by$)", re.I)
 BAD = re.compile(r"sa|nc|nd", re.I)
 
